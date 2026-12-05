@@ -1,0 +1,14 @@
+<resources>
+    <style name="RouteTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <!-- Splash (Android 12+ native, backported below 31 by core-splashscreen). -->
+    <style name="RouteTheme.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/launch_green</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_mark</item>
+        <item name="windowSplashScreenAnimationDuration">500</item>
+        <item name="postSplashScreenTheme">@style/RouteTheme</item>
+    </style>
+</resources>

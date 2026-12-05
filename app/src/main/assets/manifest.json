@@ -1,0 +1,93 @@
+{
+  "version": "aislelab-1",
+  "spec": {
+    "cmd": "sample",
+    "start": 42,
+    "pairs": 3,
+    "split": "demo",
+    "level": "standard",
+    "family": "cycle",
+    "provider": "sample",
+    "model": "sample"
+  },
+  "tasks": [
+    {
+      "pairId": "aislelab-1.demo.standard.reach.42",
+      "seed": 42,
+      "level": "standard",
+      "family": "reach",
+      "split": "demo",
+      "member": 0,
+      "expected": "yes",
+      "file": "map-0-0.png",
+      "sha256": "fc2a34029ebe4d5ce052507a81907084309fd06171032b8b8704f1d1bc92c9e9",
+      "question": "Can a cart reach B from A? Move one floor square at a time, horizontally or vertically. Dark racks block travel. The start and destination squares are walkable. Answer yes or no.",
+      "pngVerified": true
+    },
+    {
+      "pairId": "aislelab-1.demo.standard.reach.42",
+      "seed": 42,
+      "level": "standard",
+      "family": "reach",
+      "split": "demo",
+      "member": 1,
+      "expected": "no",
+      "file": "map-0-1.png",
+      "sha256": "0846a3db6fcb3bca146e2d72b87643d1a39a5f0b08fa187f70d40ac1c74d48c2",
+      "question": "Can a cart reach B from A? Move one floor square at a time, horizontally or vertically. Dark racks block travel. The start and destination squares are walkable. Answer yes or no.",
+      "pngVerified": true
+    },
+    {
+      "pairId": "aislelab-1.demo.standard.steps.43",
+      "seed": 43,
+      "level": "standard",
+      "family": "steps",
+      "split": "demo",
+      "member": 0,
+      "expected": "10",
+      "file": "map-1-0.png",
+      "sha256": "2447c87509f3bf60283c781f28a54895e75673e4cffedc3cb3bf5126c00e2fe2",
+      "question": "What is the fewest number of moves from A to B? Move one floor square at a time, horizontally or vertically. Dark racks block travel. The start and destination squares are walkable. Reply with one whole number.",
+      "pngVerified": true
+    },
+    {
+      "pairId": "aislelab-1.demo.standard.steps.43",
+      "seed": 43,
+      "level": "standard",
+      "family": "steps",
+      "split": "demo",
+      "member": 1,
+      "expected": "8",
+      "file": "map-1-1.png",
+      "sha256": "009b0e8da1196fe84bdc6ed12d57df6f9475df8c8533943bfcad0a612f3dae55",
+      "question": "What is the fewest number of moves from A to B? Move one floor square at a time, horizontally or vertically. Dark racks block travel. The start and destination squares are walkable. Reply with one whole number.",
+      "pngVerified": true
+    },
+    {
+      "pairId": "aislelab-1.demo.standard.turns.44",
+      "seed": 44,
+      "level": "standard",
+      "family": "turns",
+      "split": "demo",
+      "member": 0,
+      "expected": "3",
+      "file": "map-2-0.png",
+      "sha256": "ec1dc2abfbbf4ab2b95780085eff30a4900211d0ec24e5d7720d70c86f799eef",
+      "question": "What is the fewest number of turns on any route from A to B? Move one floor square at a time, horizontally or vertically. Dark racks block travel. The start and destination squares are walkable. Starting direction is free. Reply with one whole number.",
+      "pngVerified": true
+    },
+    {
+      "pairId": "aislelab-1.demo.standard.turns.44",
+      "seed": 44,
+      "level": "standard",
+      "family": "turns",
+      "split": "demo",
+      "member": 1,
+      "expected": "5",
+      "file": "map-2-1.png",
+      "sha256": "e6c07ccb39ff6dd4f6d5405f3c254c2bb1620549db016c240bc342a65c10c093",
+      "question": "What is the fewest number of turns on any route from A to B? Move one floor square at a time, horizontally or vertically. Dark racks block travel. The start and destination squares are walkable. Starting direction is free. Reply with one whole number.",
+      "pngVerified": true
+    }
+  ]
+}
